@@ -1,0 +1,183 @@
+{
+  "source": {
+    "recent_proof.py": "225583978eb2ce147896ab99ecaea57e29ee03d3cb889867a332606fceb493fe",
+    "proof_options.py": "2c4303fa67d354a2d9ea413d8fdee71a3b665f333e2874b4ccfded760805021e",
+    "proofread.py": "2afb8b928f98b9dc6c7a1abba827e22135d6602355fa21e84ddfca78ce8b8f5f",
+    "homophones.py": "074f2f8f2cbd471817e30537addd0391b0fe03547676b29164dbec5b9ea0f593",
+    "backend.py": "0daddd57c3dcbb19f665beadcf45d2e0081bd595097b161c29e4022a58215740"
+  },
+  "evidence": "acceptance-review-frozen-2b.json",
+  "evidence_sha256": "10085d637d8a0a0746f1ddc282184d0c37e6575ddca0b324b9128f5937041541",
+  "sample": "automatic staged targeted cases incl. corrected controls and middle edits; compute time excludes dwell",
+  "models": {},
+  "historical": [
+    {
+      "source": {
+        "recent_proof.py": "225583978eb2ce147896ab99ecaea57e29ee03d3cb889867a332606fceb493fe",
+        "proof_options.py": "2c4303fa67d354a2d9ea413d8fdee71a3b665f333e2874b4ccfded760805021e",
+        "proofread.py": "2afb8b928f98b9dc6c7a1abba827e22135d6602355fa21e84ddfca78ce8b8f5f",
+        "homophones.py": "074f2f8f2cbd471817e30537addd0391b0fe03547676b29164dbec5b9ea0f593",
+        "backend.py": "a0a6bcb66ea3628be37194757e7dfdc92e9b03922ba4aa7cbcd1c521b2abbe16"
+      },
+      "models": {
+        "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223": {
+          "平衡": {
+            "first": 16,
+            "hit": 18,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 0,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2767,
+            "p95_ms": 4551
+          },
+          "快速": {
+            "first": 9,
+            "hit": 14,
+            "n": 20,
+            "initial_hit": 7,
+            "false": 25,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 855,
+            "p95_ms": 1000
+          },
+          "充分复核": {
+            "first": 17,
+            "hit": 19,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 11,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2917,
+            "p95_ms": 4865
+          }
+        }
+      },
+      "evidence": "acceptance-review-frozen-2b.json",
+      "evidence_sha256": "10085d637d8a0a0746f1ddc282184d0c37e6575ddca0b324b9128f5937041541",
+      "sample": "automatic staged targeted cases incl. corrected controls and middle edits; compute time excludes dwell"
+    },
+    {
+      "source": {
+        "recent_proof.py": "17555e1ea3396b2f2865e33160a00c123b8dc1a0067506ca206f68fae09cc67a",
+        "proof_options.py": "174ba841d6e6e45f7fbacf15a023a42f8504cf891fc63ad83113c97d05ca7170",
+        "proofread.py": "24ee5bc1ee4b69ab321f95a804320cbd27808ea3e3f5b9adfb70943225480053",
+        "homophones.py": "6f1bd7651edb40679f0cab16b3546f233e9d6663b25ce47f3f00001b4b847301",
+        "backend.py": "b9069394820bfb3b096b3c74c12d8a6711887e70b42a18eb98f9a3d4cc49a5c4"
+      },
+      "evidence": "acceptance-recent-proof.json",
+      "evidence_sha256": "6c730fdfe0328721ab68e8f3507580e5eb50dffacc41072f1b22048140912f6f",
+      "sample": "automatic staged targeted cases incl. corrected controls and middle edits; compute time excludes dwell",
+      "models": {
+        "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897": {
+          "平衡": {
+            "first": 16,
+            "hit": 17,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 2,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 1866,
+            "p95_ms": 3297
+          },
+          "快速": {
+            "first": 8,
+            "hit": 12,
+            "n": 20,
+            "initial_hit": 8,
+            "false": 22,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 633,
+            "p95_ms": 1099
+          },
+          "充分复核": {
+            "first": 16,
+            "hit": 17,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 9,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2474,
+            "p95_ms": 3803
+          }
+        },
+        "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5": {
+          "平衡": {
+            "first": 17,
+            "hit": 18,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 3,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2491,
+            "p95_ms": 4440
+          },
+          "快速": {
+            "first": 13,
+            "hit": 14,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 23,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 1144,
+            "p95_ms": 1285
+          },
+          "充分复核": {
+            "first": 18,
+            "hit": 19,
+            "n": 20,
+            "initial_hit": 13,
+            "false": 10,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 3047,
+            "p95_ms": 4490
+          }
+        },
+        "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517": {
+          "平衡": {
+            "first": 12,
+            "hit": 13,
+            "n": 20,
+            "initial_hit": 10,
+            "false": 3,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2880,
+            "p95_ms": 5378
+          },
+          "快速": {
+            "first": 5,
+            "hit": 9,
+            "n": 20,
+            "initial_hit": 4,
+            "false": 12,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 772,
+            "p95_ms": 977
+          },
+          "充分复核": {
+            "first": 14,
+            "hit": 17,
+            "n": 20,
+            "initial_hit": 10,
+            "false": 7,
+            "clean": 27,
+            "device": "Vulkan1",
+            "median_ms": 2929,
+            "p95_ms": 5758
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Preserve exact bytes used by the model profile and the public vocabulary.
+* -text
+*.gz binary

@@ -1,0 +1,4 @@
+small_zh.msgpack.gz is the unmodified small Chinese frequency data from wordfreq v3.2, by Robyn Speer and contributors.
+Source: https://github.com/rspeer/wordfreq/blob/v3.2/wordfreq/data/small_zh.msgpack.gz
+Data license: Creative Commons Attribution-ShareAlike 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+The included upstream wordfreq-README.md provides the original data-source acknowledgments, including SUBTLEX, citations and methodology.

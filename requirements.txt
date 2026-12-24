@@ -1,0 +1,5 @@
+comtypes==1.4.12
+pywin32==312
+pypinyin==0.55.0
+jieba==0.42.1
+msgpack==1.1.2

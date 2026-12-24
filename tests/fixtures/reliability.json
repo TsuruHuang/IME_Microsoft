@@ -1,0 +1,3259 @@
+{
+  "proof": [
+    {
+      "group": "exploratory",
+      "id": "p21s-clean",
+      "left": "Please remember to attach your resume to the email.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p14d",
+      "left": "检查员把样平放进密封的试官",
+      "right": "，然后贴上标签。",
+      "gold": [
+        "检查员把样品放进密封的试官",
+        "检查员把样平放进密封的试管"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p14s",
+      "left": "检查员把样平放进密封的试管",
+      "right": "，然后贴上标签。",
+      "gold": [
+        "检查员把样品放进密封的试管"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p8s",
+      "left": "护士先为病人测凉体温再登记姓名。",
+      "right": "",
+      "gold": [
+        "护士先为病人测量体温再登记姓名。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p15d",
+      "left": "维修员跟换了刹车片，并缩短了刹车巨离",
+      "right": "，随后进行了路试。",
+      "gold": [
+        "维修员更换了刹车片，并缩短了刹车巨离",
+        "维修员跟换了刹车片，并缩短了刹车距离"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p12s",
+      "left": "取货前请确任包裹上的地址",
+      "right": "与订单一致。",
+      "gold": [
+        "取货前请确认包裹上的地址"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p6s",
+      "left": "这家面包店提拱当天烘焙的土司面包。",
+      "right": "",
+      "gold": [
+        "这家面包店提供当天烘焙的土司面包。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p16s-clean",
+      "left": "The library displays a new calendar every month.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p3d",
+      "left": "老师把答按写在了黑板右测。",
+      "right": "",
+      "gold": [
+        "老师把答案写在了黑板右测。",
+        "老师把答按写在了黑板右侧。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p12d",
+      "left": "取货前请确任包裹上的地止",
+      "right": "与订单一致。",
+      "gold": [
+        "取货前请确认包裹上的地止",
+        "取货前请确任包裹上的地址"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p5s",
+      "left": "请把收剧和发票装进牛皮纸信封。",
+      "right": "",
+      "gold": [
+        "请把收据和发票装进牛皮纸信封。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p22d",
+      "left": "The parcel contians a map and a bus tiket",
+      "right": " for tomorrow.",
+      "gold": [
+        "The parcel contains a map and a bus tiket",
+        "The parcel contians a map and a bus ticket"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p1s-clean",
+      "left": "志愿者负责引导访客进入展厅。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p11s-clean",
+      "left": "图书馆已延长周末的开馆时间。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "triple3",
+      "left": "老师收其作业后，在名册尚逐个达勾。",
+      "right": "",
+      "gold": [
+        "老师收齐作业后，在名册尚逐个达勾。",
+        "老师收其作业后，在名册上逐个达勾。",
+        "老师收其作业后，在名册尚逐个打勾。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p10s-clean",
+      "left": "工作人员按下开关，舞台上的灯光亮了起来。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p7d",
+      "left": "会议推池到周五，地点改在二楼会义室。",
+      "right": "",
+      "gold": [
+        "会议推迟到周五，地点改在二楼会义室。",
+        "会议推池到周五，地点改在二楼会议室。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p10s",
+      "left": "工作人员按下开官，舞台上的灯光亮了起来。",
+      "right": "",
+      "gold": [
+        "工作人员按下开关，舞台上的灯光亮了起来。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "triple6",
+      "left": "Our ofice will reopne in Febuary.",
+      "right": "",
+      "gold": [
+        "Our office will reopne in Febuary.",
+        "Our ofice will reopen in Febuary.",
+        "Our ofice will reopne in February."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p5s-clean",
+      "left": "请把收据和发票装进牛皮纸信封。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p6d",
+      "left": "这家面包店提拱当天烘焙的土司面抱。",
+      "right": "",
+      "gold": [
+        "这家面包店提供当天烘焙的土司面抱。",
+        "这家面包店提拱当天烘焙的土司面包。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p19s",
+      "left": "We recieved a letter about the new address yesterday.",
+      "right": "",
+      "gold": [
+        "We received a letter about the new address yesterday."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p8d",
+      "left": "护士先为病人测凉体温再登记姓明。",
+      "right": "",
+      "gold": [
+        "护士先为病人测量体温再登记姓明。",
+        "护士先为病人测凉体温再登记姓名。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p16s",
+      "left": "The libary displays a new calendar every month.",
+      "right": "",
+      "gold": [
+        "The library displays a new calendar every month."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p6s-clean",
+      "left": "这家面包店提供当天烘焙的土司面包。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p15s-clean",
+      "left": "维修员更换了刹车片，并缩短了刹车距离",
+      "right": "，随后进行了路试。",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "triple0",
+      "left": "导游提形游客在出法前系好安权带。",
+      "right": "",
+      "gold": [
+        "导游提醒游客在出法前系好安权带。",
+        "导游提形游客在出发前系好安权带。",
+        "导游提形游客在出法前系好安全带。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "triple5",
+      "left": "The mechnic repaired the engnie on Tueday.",
+      "right": "",
+      "gold": [
+        "The mechanic repaired the engnie on Tueday.",
+        "The mechnic repaired the engine on Tueday.",
+        "The mechnic repaired the engnie on Tuesday."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p9d",
+      "left": "管理员提醒大家即使归还借阅的书急。",
+      "right": "",
+      "gold": [
+        "管理员提醒大家及时归还借阅的书急。",
+        "管理员提醒大家即使归还借阅的书籍。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p21s",
+      "left": "Please remeber to attach your resume to the email.",
+      "right": "",
+      "gold": [
+        "Please remember to attach your resume to the email."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p0d",
+      "left": "请先核队编号，再把箱子搬进仓酷。",
+      "right": "",
+      "gold": [
+        "请先核对编号，再把箱子搬进仓酷。",
+        "请先核队编号，再把箱子搬进仓库。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p4s-clean",
+      "left": "值班员关闭水阀后记录了读数。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p21d",
+      "left": "Please remeber to attach your resmue to the email.",
+      "right": "",
+      "gold": [
+        "Please remember to attach your resmue to the email.",
+        "Please remeber to attach your resume to the email."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p17d",
+      "left": "Please chek the label on the pakage before shipping.",
+      "right": "",
+      "gold": [
+        "Please check the label on the pakage before shipping.",
+        "Please chek the label on the package before shipping."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p20d",
+      "left": "The bakeryy opens before the first bus arives.",
+      "right": "",
+      "gold": [
+        "The bakery opens before the first bus arives.",
+        "The bakeryy opens before the first bus arrives."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p2s",
+      "left": "乘客需要出事车票才能通过检票口。",
+      "right": "",
+      "gold": [
+        "乘客需要出示车票才能通过检票口。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p4d",
+      "left": "值班员关必水阀后记录了读树。",
+      "right": "",
+      "gold": [
+        "值班员关闭水阀后记录了读树。",
+        "值班员关必水阀后记录了读数。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p19d",
+      "left": "We recieved a letter about the new adress yesterday.",
+      "right": "",
+      "gold": [
+        "We received a letter about the new adress yesterday.",
+        "We recieved a letter about the new address yesterday."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p17s-clean",
+      "left": "Please check the label on the package before shipping.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p18s-clean",
+      "left": "The teacher asked for a second pencil during class.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p20s-clean",
+      "left": "The bakery opens before the first bus arrives.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p12s-clean",
+      "left": "取货前请确认包裹上的地址",
+      "right": "与订单一致。",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p2d",
+      "left": "乘客需要出事车票才能通过检票扣。",
+      "right": "",
+      "gold": [
+        "乘客需要出示车票才能通过检票扣。",
+        "乘客需要出事车票才能通过检票口。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p7s",
+      "left": "会议推池到周五，地点改在二楼会议室。",
+      "right": "",
+      "gold": [
+        "会议推迟到周五，地点改在二楼会议室。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p15s",
+      "left": "维修员跟换了刹车片，并缩短了刹车距离",
+      "right": "，随后进行了路试。",
+      "gold": [
+        "维修员更换了刹车片，并缩短了刹车距离"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p18s",
+      "left": "The techer asked for a second pencil during class.",
+      "right": "",
+      "gold": [
+        "The teacher asked for a second pencil during class."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "triple1",
+      "left": "请核兑表格里的姓明和邮编好码。",
+      "right": "",
+      "gold": [
+        "请核对表格里的姓明和邮编好码。",
+        "请核兑表格里的姓名和邮编好码。",
+        "请核兑表格里的姓明和邮编号码。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "triple4",
+      "left": "Please brring a pencill and a notebok tomorrow.",
+      "right": "",
+      "gold": [
+        "Please bring a pencill and a notebok tomorrow.",
+        "Please brring a pencil and a notebok tomorrow.",
+        "Please brring a pencill and a notebook tomorrow."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p9s-clean",
+      "left": "管理员提醒大家及时归还借阅的书籍。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p11d",
+      "left": "图书馆已延厂周末的开馆时坚。",
+      "right": "",
+      "gold": [
+        "图书馆已延长周末的开馆时坚。",
+        "图书馆已延厂周末的开馆时间。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p10d",
+      "left": "工作人员按下开官，舞台上的登光亮了起来。",
+      "right": "",
+      "gold": [
+        "工作人员按下开关，舞台上的登光亮了起来。",
+        "工作人员按下开官，舞台上的灯光亮了起来。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p2s-clean",
+      "left": "乘客需要出示车票才能通过检票口。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p16d",
+      "left": "The libary displays a new calender every month.",
+      "right": "",
+      "gold": [
+        "The library displays a new calender every month.",
+        "The libary displays a new calendar every month."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p0s",
+      "left": "请先核队编号，再把箱子搬进仓库。",
+      "right": "",
+      "gold": [
+        "请先核对编号，再把箱子搬进仓库。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p23s",
+      "left": "My freind brought a camera",
+      "right": " to the picnic.",
+      "gold": [
+        "My friend brought a camera"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p5d",
+      "left": "请把收剧和发票装进牛皮纸信风。",
+      "right": "",
+      "gold": [
+        "请把收据和发票装进牛皮纸信风。",
+        "请把收剧和发票装进牛皮纸信封。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p9s",
+      "left": "管理员提醒大家即使归还借阅的书籍。",
+      "right": "",
+      "gold": [
+        "管理员提醒大家及时归还借阅的书籍。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p3s-clean",
+      "left": "老师把答案写在了黑板右侧。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p8s-clean",
+      "left": "护士先为病人测量体温再登记姓名。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p4s",
+      "left": "值班员关必水阀后记录了读数。",
+      "right": "",
+      "gold": [
+        "值班员关闭水阀后记录了读数。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p1d",
+      "left": "志愿者负责引到访客进入展听。",
+      "right": "",
+      "gold": [
+        "志愿者负责引导访客进入展听。",
+        "志愿者负责引到访客进入展厅。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "triple7",
+      "left": "The captaim checked the compas before the voyge.",
+      "right": "",
+      "gold": [
+        "The captain checked the compas before the voyge.",
+        "The captaim checked the compass before the voyge.",
+        "The captaim checked the compas before the voyage."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p23s-clean",
+      "left": "My friend brought a camera",
+      "right": " to the picnic.",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p18d",
+      "left": "The techer asked for a second pencel during class.",
+      "right": "",
+      "gold": [
+        "The teacher asked for a second pencel during class.",
+        "The techer asked for a second pencil during class."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p1s",
+      "left": "志愿者负责引到访客进入展厅。",
+      "right": "",
+      "gold": [
+        "志愿者负责引导访客进入展厅。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p11s",
+      "left": "图书馆已延厂周末的开馆时间。",
+      "right": "",
+      "gold": [
+        "图书馆已延长周末的开馆时间。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p20s",
+      "left": "The bakeryy opens before the first bus arrives.",
+      "right": "",
+      "gold": [
+        "The bakery opens before the first bus arrives."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p19s-clean",
+      "left": "We received a letter about the new address yesterday.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "triple2",
+      "left": "摄影师调正镜头的焦巨，然后按下快们。",
+      "right": "",
+      "gold": [
+        "摄影师调整镜头的焦巨，然后按下快们。",
+        "摄影师调正镜头的焦距，然后按下快们。",
+        "摄影师调正镜头的焦巨，然后按下快门。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p14s-clean",
+      "left": "检查员把样品放进密封的试管",
+      "right": "，然后贴上标签。",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p22s",
+      "left": "The parcel contians a map and a bus ticket",
+      "right": " for tomorrow.",
+      "gold": [
+        "The parcel contains a map and a bus ticket"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p13d",
+      "left": "气象台预抱山口夜间会有抱雪",
+      "right": "，请留意路况。",
+      "gold": [
+        "气象台预报山口夜间会有抱雪",
+        "气象台预抱山口夜间会有暴雪"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p7s-clean",
+      "left": "会议推迟到周五，地点改在二楼会议室。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p13s-clean",
+      "left": "气象台预报山口夜间会有暴雪",
+      "right": "，请留意路况。",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p0s-clean",
+      "left": "请先核对编号，再把箱子搬进仓库。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "exploratory",
+      "id": "p17s",
+      "left": "Please chek the label on the package before shipping.",
+      "right": "",
+      "gold": [
+        "Please check the label on the package before shipping."
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p13s",
+      "left": "气象台预抱山口夜间会有暴雪",
+      "right": "，请留意路况。",
+      "gold": [
+        "气象台预报山口夜间会有暴雪"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p3s",
+      "left": "老师把答按写在了黑板右侧。",
+      "right": "",
+      "gold": [
+        "老师把答案写在了黑板右侧。"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p23d",
+      "left": "My freind brought a camra",
+      "right": " to the picnic.",
+      "gold": [
+        "My friend brought a camra",
+        "My freind brought a camera"
+      ]
+    },
+    {
+      "group": "exploratory",
+      "id": "p22s-clean",
+      "left": "The parcel contains a map and a bus ticket",
+      "right": " for tomorrow.",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "53-error",
+      "left": "起重机的维修记路已归当。",
+      "right": "",
+      "gold": [
+        "起重机的维修记录已归当。",
+        "起重机的维修记路已归档。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "43-error",
+      "left": "测绘的原始数据保存在只读目路里。",
+      "right": "",
+      "gold": [
+        "测绘的原始数据保存在只读目录里。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "42-error",
+      "left": "垫片出现裂纹后应当更幻。",
+      "right": "",
+      "gold": [
+        "垫片出现裂纹后应当更换。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "33-error",
+      "left": "水箱的阀门要缓慢关必。",
+      "right": "",
+      "gold": [
+        "水箱的阀门要缓慢关闭。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "44-preserve",
+      "left": "签证已办理延期手续。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "39-error",
+      "left": "施工队需要在天黑前撤梨现场。",
+      "right": "",
+      "gold": [
+        "施工队需要在天黑前撤离现场。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "30-error",
+      "left": "遇到火警时，所有人员须从东门蔬散。",
+      "right": "",
+      "gold": [
+        "遇到火警时，所有人员须从东门疏散。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "45-preserve",
+      "left": "下课时请擦干净黑板。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "26-preserve",
+      "left": "茶叶的外包装要保持干燥。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "40-error",
+      "left": "车票经复核后才能报消。",
+      "right": "",
+      "gold": [
+        "车票经复核后才能报销。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "28-preserve",
+      "left": "采访的笔记应当按日期整理。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "55-error",
+      "left": "观众需要提钱十分钟入厂观看演出。",
+      "right": "",
+      "gold": [
+        "观众需要提前十分钟入厂观看演出。",
+        "观众需要提钱十分钟入场观看演出。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "23-error",
+      "left": "图纸经清点后放回原来的位值。",
+      "right": "",
+      "gold": [
+        "图纸经清点后放回原来的位置。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "38-error",
+      "left": "期刊的借阅期限可以言长一周。",
+      "right": "",
+      "gold": [
+        "期刊的借阅期限可以延长一周。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "58-preserve",
+      "left": "平面图已经按照比例缩小到原图的一半。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "36-preserve",
+      "left": "面包烘好后应自然冷却。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "32-preserve",
+      "left": "乐队排练时要保持队形整齐。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "36-error",
+      "left": "面包烘好后应自然冷确。",
+      "right": "",
+      "gold": [
+        "面包烘好后应自然冷却。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "60-error",
+      "left": "培训费的发票和原始凭证需要装定在一起。",
+      "right": "",
+      "gold": [
+        "培训费的发票和原始凭证需要装订在一起。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "29-error",
+      "left": "请先给封条拍兆留档。",
+      "right": "",
+      "gold": [
+        "请先给封条拍照留档。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "31-error",
+      "left": "餐具已按规定销毒，可以使用。",
+      "right": "",
+      "gold": [
+        "餐具已按规定消毒，可以使用。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "49-preserve",
+      "left": "纸样请沿虚线剪开。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "34-error",
+      "left": "请把书稿寄往新的地止。",
+      "right": "",
+      "gold": [
+        "请把书稿寄往新的地址。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "45-error",
+      "left": "下课时请擦擦干净黑板。",
+      "right": "",
+      "gold": [
+        "下课时请擦干净黑板。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "30-preserve",
+      "left": "遇到火警时，所有人员须从东门疏散。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "44-error",
+      "left": "签证已办理延其手续。",
+      "right": "",
+      "gold": [
+        "签证已办理延期手续。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "57-error",
+      "left": "仪表显示，电池的电鸭很稳定。",
+      "right": "",
+      "gold": [
+        "仪表显示，电池的电压很稳定。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "59-preserve",
+      "left": "队员在冰面上走得很小心。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "35-preserve",
+      "left": "门店的现金由出纳保管。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "52-preserve",
+      "left": "Open the spreadsheet and select the last row.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "22-error",
+      "left": "请用卷尺测量房间的宽渡。",
+      "right": "",
+      "gold": [
+        "请用卷尺测量房间的宽度。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "27-preserve",
+      "left": "坡道转弯处要设置警示标志。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "53-preserve",
+      "left": "起重机的维修记录已归档。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "47-preserve",
+      "left": "石蜡在低温下会凝固。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "52-error",
+      "left": "Open the spreadsheet and selcet the last row.",
+      "right": "",
+      "gold": [
+        "Open the spreadsheet and select the last row."
+      ]
+    },
+    {
+      "group": "other",
+      "id": "24-error",
+      "left": "抽检的结果须经两人核队。",
+      "right": "",
+      "gold": [
+        "抽检的结果须经两人核对。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "28-error",
+      "left": "采访的笔记应当按日期整里。",
+      "right": "",
+      "gold": [
+        "采访的笔记应当按日期整理。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "50-preserve",
+      "left": "The manual must be available offline.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "47-error",
+      "left": "石蜡在低温下会疑固。",
+      "right": "",
+      "gold": [
+        "石蜡在低温下会凝固。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "48-preserve",
+      "left": "把糖浆的体积换算成毫升。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "51-preserve",
+      "left": "Please confirm the booking by Friday.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "39-preserve",
+      "left": "施工队需要在天黑前撤离现场。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "25-error",
+      "left": "雨停后再铺社电缆。",
+      "right": "",
+      "gold": [
+        "雨停后再铺设电缆。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "31-preserve",
+      "left": "餐具已按规定消毒，可以使用。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "43-preserve",
+      "left": "测绘的原始数据保存在只读目录里。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "48-error",
+      "left": "把糖浆的体积换算成豪升。",
+      "right": "",
+      "gold": [
+        "把糖浆的体积换算成毫升。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "57-preserve",
+      "left": "仪表显示，电池的电压很稳定。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "59-error",
+      "left": "队员在冰面上走得很小芯。",
+      "right": "",
+      "gold": [
+        "队员在冰面上走得很小心。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "35-error",
+      "left": "门店的现金由出纳保馆。",
+      "right": "",
+      "gold": [
+        "门店的现金由出纳保管。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "38-preserve",
+      "left": "期刊的借阅期限可以延长一周。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "37-error",
+      "left": "名单按姓氏笔画排烈。",
+      "right": "",
+      "gold": [
+        "名单按姓氏笔画排列。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "24-preserve",
+      "left": "抽检的结果须经两人核对。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "46-error",
+      "left": "GitHub的页面可以在浏览器中刷心。",
+      "right": "",
+      "gold": [
+        "GitHub的页面可以在浏览器中刷新。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "21-error",
+      "left": "维修组收工前务必切段电源。",
+      "right": "",
+      "gold": [
+        "维修组收工前务必切断电源。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "55-preserve",
+      "left": "观众需要提前十分钟入场观看演出。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "29-preserve",
+      "left": "请先给封条拍照留档。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "34-preserve",
+      "left": "请把书稿寄往新的地址。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "26-error",
+      "left": "茶叶的外包装要保持干躁。",
+      "right": "",
+      "gold": [
+        "茶叶的外包装要保持干燥。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "33-preserve",
+      "left": "水箱的阀门要缓慢关闭。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "27-error",
+      "left": "坡道转弯处要设置警事标志。",
+      "right": "",
+      "gold": [
+        "坡道转弯处要设置警示标志。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "23-preserve",
+      "left": "图纸经清点后放回原来的位置。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "60-preserve",
+      "left": "培训费的发票和原始凭证需要装订在一起。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "56-error",
+      "left": "行李的重亮比上次增家了两公斤。",
+      "right": "",
+      "gold": [
+        "行李的重量比上次增家了两公斤。",
+        "行李的重亮比上次增加了两公斤。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "49-error",
+      "left": "纸样请沿虚线减开。",
+      "right": "",
+      "gold": [
+        "纸样请沿虚线剪开。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "22-preserve",
+      "left": "请用卷尺测量房间的宽度。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "37-preserve",
+      "left": "名单按姓氏笔画排列。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "51-error",
+      "left": "Please confrim the booking by Friday.",
+      "right": "",
+      "gold": [
+        "Please confirm the booking by Friday."
+      ]
+    },
+    {
+      "group": "other",
+      "id": "50-error",
+      "left": "The manual must be availble offline.",
+      "right": "",
+      "gold": [
+        "The manual must be available offline."
+      ]
+    },
+    {
+      "group": "other",
+      "id": "58-error",
+      "left": "平面图已经按照比列缩小到原图的一半。",
+      "right": "",
+      "gold": [
+        "平面图已经按照比例缩小到原图的一半。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "42-preserve",
+      "left": "垫片出现裂纹后应当更换。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "54-error",
+      "left": "请打映预算单并签自。",
+      "right": "",
+      "gold": [
+        "请打印预算单并签自。",
+        "请打映预算单并签字。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "41-preserve",
+      "left": "入口的位置已经标注在图上。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "32-error",
+      "left": "乐队排练时要保持队形整其。",
+      "right": "",
+      "gold": [
+        "乐队排练时要保持队形整齐。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "41-error",
+      "left": "入口的位置已经标住在图上。",
+      "right": "",
+      "gold": [
+        "入口的位置已经标注在图上。"
+      ]
+    },
+    {
+      "group": "other",
+      "id": "21-preserve",
+      "left": "维修组收工前务必切断电源。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "46-preserve",
+      "left": "GitHub的页面可以在浏览器中刷新。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "40-preserve",
+      "left": "车票经复核后才能报销。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "25-preserve",
+      "left": "雨停后再铺设电缆。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "56-preserve",
+      "left": "行李的重量比上次增加了两公斤。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "other",
+      "id": "54-preserve",
+      "left": "请打印预算单并签字。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress6",
+      "left": "倒车时请看清后面的路。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress3",
+      "left": "打印机上的指示灯一直在闪。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress1",
+      "left": "请把这套样品放回原处。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress14",
+      "left": "小王在会上提出了异议。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress4",
+      "left": "我们应该相信自己的判断。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress23",
+      "left": "建议使用 PyTorch 训练这个模型。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress22",
+      "left": "曝光时间设为50 μs。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress11",
+      "left": "图纸上标出了厂房的长度。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress7",
+      "left": "把这行字的行距调大一些。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress21",
+      "left": "我们在市中心租了一间办公室。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress13",
+      "left": "这幅画的颜色比原来更深。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress8",
+      "left": "银行行长在门口等人。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress18",
+      "left": "我们正在研究重力对成像的影响。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress15",
+      "left": "他的意见得到了大家的认可。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress19",
+      "left": "会议持续了两个小时。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress5",
+      "left": "这条公式目前仍有疑点。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress10",
+      "left": "试管要放在专用的架子上。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress0",
+      "left": "先把样品平放在托盘上。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress12",
+      "left": "这个模型的权重文件还在下载。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress9",
+      "left": "费用已经记入本月的账单。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress2",
+      "left": "相机正在放映预算会议的录像。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress17",
+      "left": "价格涨了，销量却降了。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress16",
+      "left": "请核对账户中的余额。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "correct_stress",
+      "id": "stress20",
+      "left": "请把刚才那封信交给前台。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "12-error",
+      "left": "这件雨衣需要逢补。",
+      "right": "",
+      "gold": [
+        "这件雨衣需要缝补。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "9-preserve",
+      "left": "请将标题粘贴到新文档。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "16-preserve",
+      "left": "先检查网线的连接情况。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "2-preserve",
+      "left": "搬运需要两个人配合完成。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "17-error",
+      "left": "Please attch the receipt before lunch.",
+      "right": "",
+      "gold": [
+        "Please attach the receipt before lunch."
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "5-preserve",
+      "left": "工作人员正在布置展台。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "10-error",
+      "left": "他们正在讨伦章程的修改意见。",
+      "right": "",
+      "gold": [
+        "他们正在讨论章程的修改意见。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "15-preserve",
+      "left": "空调的保修期将于年底届满。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "4-preserve",
+      "left": "请到前台领取收据。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "16-error",
+      "left": "先检查网线的连结结情况。",
+      "right": "",
+      "gold": [
+        "先检查网线的连接情况。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "12-preserve",
+      "left": "这件雨衣需要缝补。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "1-preserve",
+      "left": "请把配件的清单发过来。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "13-error",
+      "left": "讲座将在下周举形。",
+      "right": "",
+      "gold": [
+        "讲座将在下周举行。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "15-error",
+      "left": "空调的保修期将于年底界满。",
+      "right": "",
+      "gold": [
+        "空调的保修期将于年底届满。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "19-preserve",
+      "left": "Run PyTorch in a separate process.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "7-preserve",
+      "left": "牛奶的储存温度不能超过八度。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "3-preserve",
+      "left": "发言的顺序已经定好了。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "7-error",
+      "left": "牛奶的储存温度不能超锅八度。",
+      "right": "",
+      "gold": [
+        "牛奶的储存温度不能超过八度。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "4-error",
+      "left": "请到前台领取收剧。",
+      "right": "",
+      "gold": [
+        "请到前台领取收据。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "2-error",
+      "left": "搬运需要两个人佩合完成。",
+      "right": "",
+      "gold": [
+        "搬运需要两个人配合完成。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "14-error",
+      "left": "请按要求填写仪器的编好。",
+      "right": "",
+      "gold": [
+        "请按要求填写仪器的编号。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "14-preserve",
+      "left": "请按要求填写仪器的编号。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "19-error",
+      "left": "Run PyTorch in a seperate process.",
+      "right": "",
+      "gold": [
+        "Run PyTorch in a separate process."
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "5-error",
+      "left": "工作人员正在部置展台。",
+      "right": "",
+      "gold": [
+        "工作人员正在布置展台。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "11-preserve",
+      "left": "请给番茄再浇水。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "8-preserve",
+      "left": "水泵已经恢复正常运行。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "8-error",
+      "left": "水泵已经恢付正常运行。",
+      "right": "",
+      "gold": [
+        "水泵已经恢复正常运行。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "18-error",
+      "left": "The package was delivred yesterday.",
+      "right": "",
+      "gold": [
+        "The package was delivered yesterday."
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "6-error",
+      "left": "为了登高作业，请配戴戴安全帽。",
+      "right": "",
+      "gold": [
+        "为了登高作业，请佩戴安全帽。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "9-error",
+      "left": "请将标题粘帖到新文档。",
+      "right": "",
+      "gold": [
+        "请将标题粘贴到新文档。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "20-error",
+      "left": "订单号出现了两次，请删出出重复项。",
+      "right": "",
+      "gold": [
+        "订单号出现了两次，请删除重复项。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "20-preserve",
+      "left": "订单号出现了两次，请删除重复项。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "6-preserve",
+      "left": "为了登高作业，请佩戴安全帽。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "11-error",
+      "left": "请给番茄再交水。",
+      "right": "",
+      "gold": [
+        "请给番茄再浇水。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "1-error",
+      "left": "请把配件的青单发过来。",
+      "right": "",
+      "gold": [
+        "请把配件的清单发过来。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "13-preserve",
+      "left": "讲座将在下周举行。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "10-preserve",
+      "left": "他们正在讨论章程的修改意见。",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "3-error",
+      "left": "发言的顺旭已经定好了。",
+      "right": "",
+      "gold": [
+        "发言的顺序已经定好了。"
+      ]
+    },
+    {
+      "group": "more_families",
+      "id": "18-preserve",
+      "left": "The package was delivered yesterday.",
+      "right": "",
+      "gold": []
+    },
+    {
+      "group": "more_families",
+      "id": "17-preserve",
+      "left": "Please attach the receipt before lunch.",
+      "right": "",
+      "gold": []
+    }
+  ],
+  "prediction": [
+    {
+      "group": "middle",
+      "id": "m4-1",
+      "left": "孩子在纸上画了一只",
+      "right": "，八条腕足上布满了吸盘。",
+      "refs": [
+        "章鱼",
+        "八爪鱼"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m1-1",
+      "left": "出门前记得带上",
+      "right": "，今天要去柜台办理开户。",
+      "refs": [
+        "身份证",
+        "证件",
+        "身份证件"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m6-0",
+      "left": "She unfolded the",
+      "right": " to find the nearest hiking trail.",
+      "refs": [
+        "map",
+        "trail map"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m10-0",
+      "left": "We heard the",
+      "right": " barking behind the gate.",
+      "refs": [
+        "dog",
+        "dogs",
+        "puppy"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m6-1",
+      "left": "She unfolded the",
+      "right": " to keep the rain off her head.",
+      "refs": [
+        "umbrella",
+        "raincoat"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m14-1",
+      "left": "扩展名一般写成",
+      "right": "，这种文件保存 Java 源代码。",
+      "refs": [
+        "java",
+        "Java"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m5-1",
+      "left": "我把",
+      "right": "放在唱机上，轻轻放下唱针。",
+      "refs": [
+        "唱片",
+        "黑胶"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m3-1",
+      "left": "他按下了",
+      "right": "，相机记录下了这一刻。",
+      "refs": [
+        "快门",
+        "快门按钮"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m0-1",
+      "left": "请把桌上的",
+      "right": "塞进枕套再拍松。",
+      "refs": [
+        "枕芯",
+        "枕头",
+        "枕心"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m14-0",
+      "left": "扩展名一般写成",
+      "right": "，这种文件保存 Python 源代码。",
+      "refs": [
+        "py",
+        "PY"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m12-0",
+      "left": "请把这段数据存成",
+      "right": "，每条记录一行，字段用逗号分隔。",
+      "refs": [
+        "CSV"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m17-0",
+      "left": "图标右下角写着",
+      "right": "，表示无线局域网连接正常。",
+      "refs": [
+        "Wi-Fi",
+        "WiFi",
+        "WLAN"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m8-1",
+      "left": "Please turn the",
+      "right": " to page fifteen and read aloud.",
+      "refs": [
+        "book",
+        "textbook",
+        "pages"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m13-0",
+      "left": "我用",
+      "right": "给这个网页设置字体和颜色。",
+      "refs": [
+        "CSS"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m10-1",
+      "left": "We heard the",
+      "right": " ticking on the mantelpiece.",
+      "refs": [
+        "clock",
+        "watch"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m3-0",
+      "left": "他按下了",
+      "right": "，电梯门缓缓打开。",
+      "refs": [
+        "开门键",
+        "开门按钮",
+        "按钮",
+        "电梯按钮"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m1-0",
+      "left": "出门前记得带上",
+      "right": "，预报下午有暴雨。",
+      "refs": [
+        "雨伞",
+        "伞",
+        "雨衣",
+        "雨具"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m11-0",
+      "left": "She poured the",
+      "right": " into the fuel tank.",
+      "refs": [
+        "gasoline",
+        "petrol",
+        "fuel",
+        "gas",
+        "diesel"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m11-1",
+      "left": "She poured the",
+      "right": " into her teacup.",
+      "refs": [
+        "tea",
+        "milk",
+        "water"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m17-1",
+      "left": "图标右下角写着",
+      "right": "，表示全球定位信号已锁定。",
+      "refs": [
+        "GPS"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m4-0",
+      "left": "孩子在纸上画了一只",
+      "right": "，长耳朵旁边还有一根胡萝卜。",
+      "refs": [
+        "兔子",
+        "小兔",
+        "白兔"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m7-1",
+      "left": "He tied his",
+      "right": " before putting on his suit jacket.",
+      "refs": [
+        "tie",
+        "necktie",
+        "bow tie"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m7-0",
+      "left": "He tied his",
+      "right": " before going for a run.",
+      "refs": [
+        "shoes",
+        "shoelaces",
+        "laces",
+        "running shoes"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m15-1",
+      "left": "这个键盘上的",
+      "right": "键可以把光标跳到下一栏。",
+      "refs": [
+        "Tab"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m13-1",
+      "left": "我用",
+      "right": "为这个仓库创建了一个新分支。",
+      "refs": [
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m8-0",
+      "left": "Please turn the",
+      "right": " clockwise to unlock the door.",
+      "refs": [
+        "key",
+        "knob",
+        "handle"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m16-0",
+      "left": "这份文件请用",
+      "right": "打开，它是一个多工作表的 xlsx 文件。",
+      "refs": [
+        "Excel",
+        "Microsoft Excel",
+        "WPS"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m15-0",
+      "left": "这个键盘上的",
+      "right": "键可以退出当前对话框。",
+      "refs": [
+        "Esc",
+        "Escape"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m9-0",
+      "left": "They crossed the",
+      "right": " on a ferry at sunrise.",
+      "refs": [
+        "river",
+        "lake",
+        "channel",
+        "bay"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m2-1",
+      "left": "店员给我一张",
+      "right": "，上面写着每道菜的价格。",
+      "refs": [
+        "菜单",
+        "价目表"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m5-0",
+      "left": "我把",
+      "right": "贴到信封右上角才寄走。",
+      "refs": [
+        "邮票"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m0-0",
+      "left": "请把桌上的",
+      "right": "插进锁孔再转半圈。",
+      "refs": [
+        "钥匙",
+        "备用钥匙"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m12-1",
+      "left": "请把这段数据存成",
+      "right": "，顶层对象用花括号包围。",
+      "refs": [
+        "JSON"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m9-1",
+      "left": "They crossed the",
+      "right": " on camels for three days.",
+      "refs": [
+        "desert",
+        "dunes",
+        "sand"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m2-0",
+      "left": "店员给我一张",
+      "right": "，可以抵扣下次购物金额。",
+      "refs": [
+        "优惠券",
+        "代金券",
+        "抵用券",
+        "折扣券"
+      ]
+    },
+    {
+      "group": "middle",
+      "id": "m16-1",
+      "left": "这份文件请用",
+      "right": "打开，它是一个带幻灯片动画的 pptx 文件。",
+      "refs": [
+        "PowerPoint",
+        "PPT",
+        "WPS"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h0-1",
+      "left": "她从抽屉里拿出",
+      "right": "，在纸上擦去了铅笔印。",
+      "refs": [
+        "橡皮",
+        "橡皮擦"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h6-1",
+      "left": "设计师建议导出为",
+      "right": "，这样可以保存逐帧循环播放的小动画。",
+      "refs": [
+        "GIF",
+        "APNG",
+        "WebP"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h2-0",
+      "left": "领队让大家拿出",
+      "right": "，确认磁针是否指向北方。",
+      "refs": [
+        "指南针",
+        "罗盘",
+        "指北针"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h7-0",
+      "left": "剪辑师按下了",
+      "right": "键，把删除的上一段镜头粘贴回时间线。",
+      "refs": [
+        "Ctrl+V",
+        "Command+V",
+        "粘贴"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h3-1",
+      "left": "She reached for the",
+      "right": " to measure the length of the shelf.",
+      "refs": [
+        "ruler",
+        "tape",
+        "measuring tape",
+        "tape measure"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h1-1",
+      "left": "门口停着一辆",
+      "right": "，车厢里配有担架和氧气瓶。",
+      "refs": [
+        "救护车",
+        "急救车"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h6-0",
+      "left": "设计师建议导出为",
+      "right": "，这样缩放矢量图时边缘依然清晰。",
+      "refs": [
+        "SVG",
+        "PDF",
+        "EPS"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h4-0",
+      "left": "He filled the",
+      "right": " with air before riding his bicycle.",
+      "refs": [
+        "tire",
+        "tyre",
+        "tires",
+        "tyres"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h5-1",
+      "left": "We saw the",
+      "right": " leaping out of the ocean beside our boat.",
+      "refs": [
+        "dolphin",
+        "whale",
+        "fish",
+        "dolphins"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h7-1",
+      "left": "剪辑师按下了",
+      "right": "键，开始或暂停播放当前片段。",
+      "refs": [
+        "空格",
+        "Space",
+        "空格键"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h8-1",
+      "left": "访问这个网站要输入",
+      "right": "，它通常以 https 开头。",
+      "refs": [
+        "URL",
+        "网址",
+        "链接",
+        "地址",
+        "域名"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h2-1",
+      "left": "领队让大家拿出",
+      "right": "，把湿漉漉的头发擦干。",
+      "refs": [
+        "毛巾",
+        "干毛巾",
+        "浴巾"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h0-0",
+      "left": "她从抽屉里拿出",
+      "right": "，穿好线后缝上了纽扣。",
+      "refs": [
+        "针",
+        "缝衣针",
+        "针线"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h3-0",
+      "left": "She reached for the",
+      "right": " to cut a sheet of wrapping paper.",
+      "refs": [
+        "scissors",
+        "shears",
+        "knife"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h5-0",
+      "left": "We saw the",
+      "right": " circling high above the mountain with its wings spread.",
+      "refs": [
+        "eagle",
+        "bird",
+        "hawk",
+        "vulture"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h4-1",
+      "left": "He filled the",
+      "right": " with ink before he started writing.",
+      "refs": [
+        "pen",
+        "fountain pen",
+        "inkwell"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h1-0",
+      "left": "门口停着一辆",
+      "right": "，车顶亮着空车灯，可以招手打车。",
+      "refs": [
+        "出租车",
+        "的士"
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": "h8-0",
+      "left": "访问这个网站要输入",
+      "right": "，这是一组六位数的一次性验证码。",
+      "refs": [
+        "OTP",
+        "验证码",
+        "动态码",
+        "动态密码",
+        "一次性密码"
+      ]
+    },
+    {
+      "group": "intact",
+      "id": "intact6",
+      "left": "班车将在",
+      "right": "明天早上出发。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact3",
+      "left": "我打开窗户",
+      "right": "让空气流通。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact1",
+      "left": "我们准备",
+      "right": "出发了。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact14",
+      "left": "Please turn",
+      "right": " the page.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact4",
+      "left": "我们已经",
+      "right": "提交了报告。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact23",
+      "left": "The book",
+      "right": " is on the shelf.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact22",
+      "left": "My friend",
+      "right": " is here.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact11",
+      "left": "客厅里有",
+      "right": "两把椅子。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact7",
+      "left": "请把表格保存为",
+      "right": "PDF。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact21",
+      "left": "It is",
+      "right": " raining.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact13",
+      "left": "Open the",
+      "right": " door.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact8",
+      "left": "今天下午",
+      "right": "没有下雨。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact18",
+      "left": "I am",
+      "right": " ready.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact15",
+      "left": "He finished",
+      "right": " his homework.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact19",
+      "left": "We have",
+      "right": " enough time.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact5",
+      "left": "事情进展",
+      "right": "很顺利。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact10",
+      "left": "工作人员",
+      "right": "正在核对信息。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact0",
+      "left": "她从抽屉里拿出",
+      "right": "橡皮擦。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact12",
+      "left": "I saw the",
+      "right": " sun rise.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact9",
+      "left": "外面正在",
+      "right": "下大雪。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact2",
+      "left": "请把钥匙",
+      "right": "放回桌面。",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact17",
+      "left": "She took the",
+      "right": " train to London.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact16",
+      "left": "We arrived",
+      "right": " at noon.",
+      "refs": []
+    },
+    {
+      "group": "intact",
+      "id": "intact20",
+      "left": "She chose",
+      "right": " a red pen.",
+      "refs": []
+    },
+    {
+      "group": "new",
+      "id": "new3-0",
+      "left": "食堂把剩饭装进",
+      "right": "，拉紧袋口后投入厨余垃圾桶。",
+      "refs": [
+        "垃圾袋",
+        "塑料袋",
+        "袋子"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new1-1",
+      "left": "样品放到了",
+      "right": "里，关上门后开始低温冷冻。",
+      "refs": [
+        "冰箱",
+        "冷冻柜",
+        "冰柜",
+        "冷冻室"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new0-1",
+      "left": "请把读数记为",
+      "right": "，单位是毫秒。",
+      "refs": [
+        "时间",
+        "时长",
+        "延迟",
+        "延时",
+        "持续时间"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new7-0",
+      "left": "She grabbed a",
+      "right": " to sweep the kitchen floor.",
+      "refs": [
+        "broom",
+        "brush"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new2-0",
+      "left": "修理工拿起",
+      "right": "，拧紧了十字螺钉。",
+      "refs": [
+        "螺丝刀",
+        "十字螺丝刀",
+        "起子",
+        "改锥"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new11-1",
+      "left": "Please export the file as",
+      "right": " so it can be opened as a plain text table with comma-separated values.",
+      "refs": [
+        "CSV",
+        ".csv",
+        "a CSV",
+        "a CSV file"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new11-0",
+      "left": "Please export the file as",
+      "right": " so the background stays transparent in a raster image.",
+      "refs": [
+        "PNG",
+        "WebP",
+        ".png",
+        "GIF",
+        "TIFF"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new5-1",
+      "left": "测量前先将",
+      "right": "串入电路，读出电流。",
+      "refs": [
+        "电流表",
+        "安培表",
+        "电流计",
+        "万用表"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new3-1",
+      "left": "食堂把剩饭装进",
+      "right": "，盖上盖子放进冰箱保鲜。",
+      "refs": [
+        "保鲜盒",
+        "饭盒",
+        "盒子",
+        "餐盒"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new10-1",
+      "left": "He put the",
+      "right": " in the lock and turned it.",
+      "refs": [
+        "key",
+        "keys"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new6-1",
+      "left": "He checked the",
+      "right": " to see how much battery life remained.",
+      "refs": [
+        "battery",
+        "battery indicator",
+        "battery level",
+        "indicator",
+        "screen",
+        "display",
+        "phone"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new4-0",
+      "left": "她推开",
+      "right": "，走进会议室。",
+      "refs": [
+        "门",
+        "房门",
+        "会议室的门",
+        "大门"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new9-0",
+      "left": "They hired a",
+      "right": " to take pictures at the wedding.",
+      "refs": [
+        "photographer",
+        "wedding photographer"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new7-1",
+      "left": "She grabbed a",
+      "right": " to dry her hair after the shower.",
+      "refs": [
+        "towel",
+        "hair dryer",
+        "blow dryer"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new9-1",
+      "left": "They hired a",
+      "right": " to fix the leaking sink.",
+      "refs": [
+        "plumber"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new2-1",
+      "left": "修理工拿起",
+      "right": "，将钉子敲进木板。",
+      "refs": [
+        "锤子",
+        "铁锤",
+        "榔头",
+        "锤"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new5-0",
+      "left": "测量前先将",
+      "right": "接到电路两端，读出电压。",
+      "refs": [
+        "电压表",
+        "电压计",
+        "万用表",
+        "伏特表"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new0-0",
+      "left": "请把读数记为",
+      "right": "，单位是兆赫。",
+      "refs": [
+        "频率",
+        "工作频率",
+        "信号频率"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new6-0",
+      "left": "He checked the",
+      "right": " before boarding to find his seat number.",
+      "refs": [
+        "boarding pass",
+        "ticket",
+        "pass"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new4-1",
+      "left": "她推开",
+      "right": "，让阳光透过纱窗照进来。",
+      "refs": [
+        "窗",
+        "窗户",
+        "玻璃窗"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new1-0",
+      "left": "样品放到了",
+      "right": "下，调节物镜观察细胞。",
+      "refs": [
+        "显微镜",
+        "光学显微镜"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new8-1",
+      "left": "The nurse used a",
+      "right": " to listen to the patient’s heartbeat.",
+      "refs": [
+        "stethoscope"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new8-0",
+      "left": "The nurse used a",
+      "right": " to check the patient’s temperature.",
+      "refs": [
+        "thermometer",
+        "digital thermometer"
+      ]
+    },
+    {
+      "group": "new",
+      "id": "new10-0",
+      "left": "He put the",
+      "right": " in the toaster for breakfast.",
+      "refs": [
+        "bread",
+        "toast",
+        "slices",
+        "bagel",
+        "slice of bread"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-9",
+      "left": "风太大了，请把窗户",
+      "right": "",
+      "refs": [
+        "关上",
+        "关好",
+        "关闭"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-3",
+      "left": "电影院检票时请打开购票",
+      "right": "",
+      "refs": [
+        "二维码",
+        "凭证",
+        "记录",
+        "页面"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-0",
+      "left": "Peanut butter and",
+      "right": "",
+      "refs": [
+        "jelly",
+        "jam"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-8",
+      "left": "To make tea, first boil some",
+      "right": "",
+      "refs": [
+        "water"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-1",
+      "left": "Please fasten your seat",
+      "right": "",
+      "refs": [
+        "belt",
+        "belts"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-5",
+      "left": "我们用 GitHub 来托管项目的",
+      "right": "",
+      "refs": [
+        "代码",
+        "源码",
+        "仓库",
+        "源代码"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-11",
+      "left": "把豆浆倒进杯子之前先摇",
+      "right": "",
+      "refs": [
+        "匀",
+        "一摇",
+        "晃"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-7",
+      "left": "借来的书快到期了，可以在网上办理",
+      "right": "",
+      "refs": [
+        "续借",
+        "延期"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-1",
+      "left": "雨停以后，天边出现了一道",
+      "right": "",
+      "refs": [
+        "彩虹"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-4",
+      "left": "把扫描件导出成一个",
+      "right": "",
+      "refs": [
+        "PDF",
+        "文件",
+        "文档"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-0",
+      "left": "苹果手机的操作系统叫",
+      "right": "",
+      "refs": [
+        "iOS"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-10",
+      "left": "在网页里负责样式的语言叫",
+      "right": "",
+      "refs": [
+        "CSS"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-5",
+      "left": "We need a needle and",
+      "right": "",
+      "refs": [
+        "thread"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-2",
+      "left": "安卓应用安装包的文件扩展名是",
+      "right": "",
+      "refs": [
+        "APK",
+        "aab"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-9",
+      "left": "Please sign on the dotted",
+      "right": "",
+      "refs": [
+        "line"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-6",
+      "left": "毕业典礼上，校长为学生颁发",
+      "right": "",
+      "refs": [
+        "毕业证书",
+        "证书",
+        "学位证书",
+        "奖状"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-2",
+      "left": "乘坐高铁前请先通过",
+      "right": "",
+      "refs": [
+        "安检",
+        "安全检查",
+        "检票"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-10",
+      "left": "The library closes at half past",
+      "right": "",
+      "refs": [
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "four",
+        "three",
+        "two",
+        "one",
+        "eleven",
+        "twelve"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-11",
+      "left": "Each guest received a room",
+      "right": "",
+      "refs": [
+        "key",
+        "number"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-11",
+      "left": "同事发来了会议的 Zoom",
+      "right": "",
+      "refs": [
+        "链接",
+        "邀请",
+        "link",
+        "会议号"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-8",
+      "left": "请沿着蓝色箭头走到紧急",
+      "right": "",
+      "refs": [
+        "出口",
+        "通道"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-3",
+      "left": "A leap year has 366",
+      "right": "",
+      "refs": [
+        "days"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-2",
+      "left": "The opposite of north is",
+      "right": "",
+      "refs": [
+        "south"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-7",
+      "left": "屏幕显示 No Signal，先检查显示器的",
+      "right": "",
+      "refs": [
+        "信号线",
+        "连接线",
+        "电源",
+        "接口",
+        "输入源",
+        "线缆"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-3",
+      "left": "在 Windows 里复制文本的快捷键是",
+      "right": "",
+      "refs": [
+        "Ctrl",
+        "Ctrl-C",
+        "Ctrl+C"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-4",
+      "left": "Please keep this receipt for your",
+      "right": "",
+      "refs": [
+        "records",
+        "reference"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-8",
+      "left": "这段 Python 代码缺少了一个右",
+      "right": "",
+      "refs": [
+        "括号",
+        "方括号"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-6",
+      "left": "想在浏览器控制台运行一段",
+      "right": "",
+      "refs": [
+        "JavaScript",
+        "JS",
+        "代码",
+        "脚本"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-6",
+      "left": "The pianist sat down at the",
+      "right": "",
+      "refs": [
+        "piano",
+        "keyboard"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-5",
+      "left": "冰箱门没关紧，冷冻室开始",
+      "right": "",
+      "refs": [
+        "结霜",
+        "结冰",
+        "化冰",
+        "升温"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-10",
+      "left": "输入账号后，系统会提示你输入",
+      "right": "",
+      "refs": [
+        "密码",
+        "验证码"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-0",
+      "left": "取件时请出示取件",
+      "right": "",
+      "refs": [
+        "码",
+        "凭证",
+        "二维码"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-1",
+      "left": "这个接口接收的轻量级文本格式叫",
+      "right": "",
+      "refs": [
+        "JSON",
+        "XML",
+        "CSV"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e1-7",
+      "left": "After the storm, the sun came",
+      "right": "",
+      "refs": [
+        "out",
+        "back"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e0-4",
+      "left": "开会前我把议程发到了工作",
+      "right": "",
+      "refs": [
+        "群",
+        "邮箱"
+      ]
+    },
+    {
+      "group": "end",
+      "id": "e2-9",
+      "left": "图片背景要透明，我会导出成",
+      "right": "",
+      "refs": [
+        "PNG",
+        "WebP",
+        "GIF"
+      ]
+    }
+  ]
+}
